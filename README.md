@@ -25,8 +25,6 @@
 
 ## 下载模块
 
-- [1.34 安装包与更新日志](https://github.com/Xposed-Modules-Repo/io.github.saycm.huyaplus/releases/tag/39-1.34)
-
 - [安装包与发布说明](https://github.com/Xposed-Modules-Repo/io.github.saycm.huyaplus/releases)
 - [完整变更记录](CHANGELOG.md)
 
